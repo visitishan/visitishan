@@ -44,7 +44,7 @@ Data Engineer and Tech Lead based in Mumbai with **9+ years** of experience arch
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=visitishan&show_icons=true&theme=radical" alt="Ishan's GitHub stats" />
+  <img src="https://streak-stats.demolab.com/?user=visitishan&theme=github-dark-blue&hide_border=true" alt="Ishan's GitHub stats" />
 </p>
 
 ---
