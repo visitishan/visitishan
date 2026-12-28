@@ -2,6 +2,10 @@
 <h3 align="center">💻 Data Engineer | Data Scientist | Gen-AI Enthusiast 💻</h3>
 
 <p align="center">
+    <a href="https://github.com/sponsors/visitishan"><img src="https://img.shields.io/badge/Sponsor-%E2%9D%A4-ea4aaa?logo=githubsponsors&logoColor=white" alt="Sponsor me on GitHub" /></a>
+</p>
+
+<p align="center">
     <img src="https://komarev.com/ghpvc/?username=visitishan&label=Profile%20views&color=0e75b6&style=flat" alt="visitishan" />
 </p>
 
@@ -31,6 +35,14 @@
 <p align="center">
     <img src="https://github-readme-stats.vercel.app/api?username=visitishan&show_icons=true&theme=radical" alt="Ishan's GitHub stats" />
 </p>
+
+---
+
+## 💖 Support My Work
+
+If you find my open-source tools or libraries useful, consider sponsoring me on GitHub! Even **$1** (one-time or monthly) helps keep these projects active and free.
+
+[![Sponsor @visitishan](https://img.shields.io/badge/Sponsor-%40visitishan-ea4aaa?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/visitishan)
 
 ---
 
